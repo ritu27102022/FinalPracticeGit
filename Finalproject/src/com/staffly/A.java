@@ -19,7 +19,7 @@ public class A
 		
 		System.out.println("this is m");
 		System.out.println("This is m3");
-		Sysytem.out.println("This is m4");
+		System.out.println("This is m4");
 	}
 	
 
